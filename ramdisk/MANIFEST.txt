@@ -1,0 +1,180 @@
+========================================================================
+SSH RAMDISK BUILD MANIFEST
+Generated: 2026-06-21 21:06:21
+========================================================================
+
+OUTPUT ARTIFACTS:
+  ramdisk_ssh.dmg       23,109,632 bytes (22.0 MiB)
+  trustcache.raw               768 bytes
+  trustcache.im4p              812 bytes
+
+TRUSTCACHE INFO:
+  version = 2
+  uuid = 6FB00928-045A-4882-9329-49512CE10383
+  entry count = 31
+  02254631a28d4a5bf3a2dd8c9b82c3860bde4477 [none] [2] [0]
+
+MACH-O BINARIES (with CDHash from trustcache):
+------------------------------------------------------------------------
+  /System/Library/Accounts/Notification/CloudBookmarksAccountsNotifier.bundle/CloudBookmarksAccountsNotifier
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit dynamically linked shared library arm64] [arm64e:Mach-O 64-bit dynamically linked shared library arm64e]
+/tmp/sshrd_verify/System/Library/Accounts/Notification/CloudBookmarksAccountsNotifier.bundle/CloudBookmarksAccountsNotifier (for architecture arm64):	Mach-O 64-bit dynamically linked shared library arm64
+/tmp/sshrd_verify/System/Library/Accounts/Notification/CloudBookmarksAccountsNotifier.bundle/CloudBookmarksAccountsNotifier (for architecture arm64e):	Mach-O 64-bit dynamically linked shared library arm64e
+    Size: 168,976 bytes
+    CDHash: 61a772cc675153be5693772f50dfc7319aab8f92
+
+  /System/Library/Assistant/Plugins/Safari.assistantBundle/Safari
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit bundle arm64] [arm64e:Mach-O 64-bit bundle arm64e]
+/tmp/sshrd_verify/System/Library/Assistant/Plugins/Safari.assistantBundle/Safari (for architecture arm64):	Mach-O 64-bit bundle arm64
+/tmp/sshrd_verify/System/Library/Assistant/Plugins/Safari.assistantBundle/Safari (for architecture arm64e):	Mach-O 64-bit bundle arm64e
+    Size: 169,120 bytes
+    CDHash: b9cc134d8fc0743ab1cb00a456338fc37e53836e
+
+  /System/Library/Assistant/Plugins/WebSearch.assistantBundle/WebSearch
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit bundle arm64] [arm64e:Mach-O 64-bit bundle arm64e]
+/tmp/sshrd_verify/System/Library/Assistant/Plugins/WebSearch.assistantBundle/WebSearch (for architecture arm64):	Mach-O 64-bit bundle arm64
+/tmp/sshrd_verify/System/Library/Assistant/Plugins/WebSearch.assistantBundle/WebSearch (for architecture arm64e):	Mach-O 64-bit bundle arm64e
+    Size: 169,120 bytes
+    CDHash: 753ef03d8dd2ac247a7e41754e88196388337efe
+
+  /System/Library/CoreServices/SafariSupport.bundle/SafariBookmarksSyncAgent
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit executable arm64] [arm64e]
+/tmp/sshrd_verify/System/Library/CoreServices/SafariSupport.bundle/SafariBookmarksSyncAgent (for architecture arm64):	Mach-O 64-bit executable arm64
+/tmp/sshrd_verify/System/Library/CoreServices/SafariSupport.bundle/SafariBookmarksSyncAgent (for architecture arm64e):	Mach-O 64-bit executable arm64e
+    Size: 2,662,224 bytes
+    CDHash: 584be0db5550eac09c22a9448ddf1d9b4df51a1d
+
+  /System/Library/DataClassMigrators/CloudTabsMigrator.migrator/CloudTabsMigrator
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit bundle arm64] [arm64e:Mach-O 64-bit bundle arm64e]
+/tmp/sshrd_verify/System/Library/DataClassMigrators/CloudTabsMigrator.migrator/CloudTabsMigrator (for architecture arm64):	Mach-O 64-bit bundle arm64
+/tmp/sshrd_verify/System/Library/DataClassMigrators/CloudTabsMigrator.migrator/CloudTabsMigrator (for architecture arm64e):	Mach-O 64-bit bundle arm64e
+    Size: 168,016 bytes
+    CDHash: a04bed25e5d9498805715f190f38a5505f16a8ce
+
+  /System/Library/DataClassMigrators/MobileSafari.migrator/MobileSafari
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit bundle arm64] [arm64e:Mach-O 64-bit bundle arm64e]
+/tmp/sshrd_verify/System/Library/DataClassMigrators/MobileSafari.migrator/MobileSafari (for architecture arm64):	Mach-O 64-bit bundle arm64
+/tmp/sshrd_verify/System/Library/DataClassMigrators/MobileSafari.migrator/MobileSafari (for architecture arm64e):	Mach-O 64-bit bundle arm64e
+    Size: 277,696 bytes
+    CDHash: 571251e616c45e4e1a637ba6060980afa6e81056
+
+  /System/Library/PreferenceBundles/MobileSafariSettings.bundle/MobileSafariSettings
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit dynamically linked shared library arm64] [arm64e:Mach-O 64-bit dynamically linked shared library arm64e]
+/tmp/sshrd_verify/System/Library/PreferenceBundles/MobileSafariSettings.bundle/MobileSafariSettings (for architecture arm64):	Mach-O 64-bit dynamically linked shared library arm64
+/tmp/sshrd_verify/System/Library/PreferenceBundles/MobileSafariSettings.bundle/MobileSafariSettings (for architecture arm64e):	Mach-O 64-bit dynamically linked shared library arm64e
+    Size: 1,667,312 bytes
+    CDHash: 02254631a28d4a5bf3a2dd8c9b82c3860bde4477
+
+  /System/Library/UsageBundles/SafariUsageBundle.bundle/SafariUsageBundle
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit bundle arm64] [arm64e:Mach-O 64-bit bundle arm64e]
+/tmp/sshrd_verify/System/Library/UsageBundles/SafariUsageBundle.bundle/SafariUsageBundle (for architecture arm64):	Mach-O 64-bit bundle arm64
+/tmp/sshrd_verify/System/Library/UsageBundles/SafariUsageBundle.bundle/SafariUsageBundle (for architecture arm64e):	Mach-O 64-bit bundle arm64e
+    Size: 207,904 bytes
+    CDHash: 877b3a792cb373cb88fe6080e8324e1c2bac799d
+
+  /usr/libexec/AuthenticationServicesAgent
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit executable arm64] [arm64e:Mach-O 64-bit executable arm64e]
+/tmp/sshrd_verify/usr/libexec/AuthenticationServicesAgent (for architecture arm64):	Mach-O 64-bit executable arm64
+/tmp/sshrd_verify/usr/libexec/AuthenticationServicesAgent (for architecture arm64e):	Mach-O 64-bit executable arm64e
+    Size: 139,904 bytes
+    CDHash: 87981bd0b9ef8d2c47cf48e6410f6c12a648b7cb
+
+  /usr/libexec/com.apple.Safari.History
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit executable arm64] [arm64e:Mach-O 64-bit executable arm64e]
+/tmp/sshrd_verify/usr/libexec/com.apple.Safari.History (for architecture arm64):	Mach-O 64-bit executable arm64
+/tmp/sshrd_verify/usr/libexec/com.apple.Safari.History (for architecture arm64e):	Mach-O 64-bit executable arm64e
+    Size: 137,920 bytes
+    CDHash: 2105fa6a81bbdd78317d65208886c2e5942d4f50
+
+  /usr/libexec/passwordbreachd
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit executable arm64] [arm64e:Mach-O 64-bit executable arm64e]
+/tmp/sshrd_verify/usr/libexec/passwordbreachd (for architecture arm64):	Mach-O 64-bit executable arm64
+/tmp/sshrd_verify/usr/libexec/passwordbreachd (for architecture arm64e):	Mach-O 64-bit executable arm64e
+    Size: 168,240 bytes
+    CDHash: 4454616715aaa8a5bb4f910dee392e3f5a145b3e
+
+  /usr/libexec/safarifetcherd
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit executable arm64] [arm64e:Mach-O 64-bit executable arm64e]
+/tmp/sshrd_verify/usr/libexec/safarifetcherd (for architecture arm64):	Mach-O 64-bit executable arm64
+/tmp/sshrd_verify/usr/libexec/safarifetcherd (for architecture arm64e):	Mach-O 64-bit executable arm64e
+    Size: 366,240 bytes
+    CDHash: 82d8262098b389e792203b8952f6503a6cee8000
+
+  /usr/libexec/webbookmarksd
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit executable arm64] [arm64e:Mach-O 64-bit executable arm64e]
+/tmp/sshrd_verify/usr/libexec/webbookmarksd (for architecture arm64):	Mach-O 64-bit executable arm64
+/tmp/sshrd_verify/usr/libexec/webbookmarksd (for architecture arm64e):	Mach-O 64-bit executable arm64e
+    Size: 408,016 bytes
+    CDHash: 2325749e8efe517dc8575b2b52db465edfb6542b
+
+  /usr/libexec/webinspectord
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit executable arm64] [arm64e:Mach-O 64-bit executable arm64e]
+/tmp/sshrd_verify/usr/libexec/webinspectord (for architecture arm64):	Mach-O 64-bit executable arm64
+/tmp/sshrd_verify/usr/libexec/webinspectord (for architecture arm64e):	Mach-O 64-bit executable arm64e
+    Size: 168,416 bytes
+    CDHash: 710fc0605d2d5e7fe4f51dc770efb27ec68c0421
+
+  /usr/libexec/webpushd
+    Type: Mach-O universal binary with 2 architectures: [arm64:Mach-O 64-bit executable arm64] [arm64e:Mach-O 64-bit executable arm64e]
+/tmp/sshrd_verify/usr/libexec/webpushd (for architecture arm64):	Mach-O 64-bit executable arm64
+/tmp/sshrd_verify/usr/libexec/webpushd (for architecture arm64e):	Mach-O 64-bit executable arm64e
+    Size: 134,496 bytes
+    CDHash: c9a5894dc9a8229cee35e037e24852f090c3855e
+
+  /usr/local/bin/dropbear
+    Type: Mach-O 64-bit executable arm64e
+    Size: 323,136 bytes
+    CDHash: c1f086b3512a6d6a53c2a6b696fa35d2d98a12a9
+
+SSH ADDITIONS (custom binaries):
+------------------------------------------------------------------------
+  /usr/local/bin/dropbear
+    Mach-O 64-bit executable arm64e
+    Dropbear SSH server, listening on port 44
+
+  /usr/local/bin/restored_external
+    POSIX shell script (boot entrypoint)
+    Starts dropbear SSH daemon on port 44
+
+TOTAL FILES ON RAMDISK: 947
+
+RAMDISK STRUCTURE NOTES:
+------------------------------------------------------------------------
+  - Based on stock iOS restore ramdisk (078-27668-719.dmg)
+  - No /sbin/launchd (iBoot invokes restored_external directly)
+  - No /System/Library/LaunchDaemons/ (not needed for SSH ramdisk)
+  - restored_external is a shell script that starts dropbear
+  - Stock Safari/WebKit bundles present from base image
+
+BOOT COMMAND SEQUENCE:
+------------------------------------------------------------------------
+  # 1. Enter DFU mode on the device
+  # 2. Send iBSS and iBEC via irecovery/gaster:
+  irecovery -f iBSS.im4p
+  irecovery -f iBEC.im4p
+
+  # 3. Set boot arguments and load ramdisk components:
+  irecovery -c 'setenv boot-args rd=md0 -v wdt=-1'
+  irecovery -c 'setenv auto-boot false'
+
+  # 4. Send DeviceTree:
+  irecovery -f devicetree.im4p
+  irecovery -c devicetree
+
+  # 5. Send Trustcache:
+  irecovery -f trustcache.im4p
+  irecovery -c firmware
+
+  # 6. Send Ramdisk:
+  irecovery -f ramdisk_ssh.dmg   # (or wrapped as IM4P)
+  irecovery -c ramdisk
+
+  # 7. Send KernelCache and boot:
+  irecovery -f kernelcache.im4p
+  irecovery -c bootx
+
+  # 8. Connect via SSH (after boot):
+  iproxy 2222 44 &
+  ssh -p 2222 -o StrictHostKeyChecking=no root@localhost
+
+========================================================================
