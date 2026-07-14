@@ -631,6 +631,10 @@ class KernelPatchfinder:
         n = 0
         if 'PE_i_can_has_debugger' in results:
             off = results['PE_i_can_has_debugger']
+            # Preserve a leading BTI landing pad / PACIBSP so indirect callers
+            # under BTI enforcement (A13+) don't fault on the patched entry.
+            if rd32(self.data, off) in (BTI_C_U32, PACIBSP_U32):
+                off += 4
             self.emit(off, p32(MOV_W0_1_U32), "PE_i_can_has_debugger → MOV W0, #1")
             self.emit(off + 4, p32(RETAB_U32), "PE_i_can_has_debugger → RETAB")
             n += 2
